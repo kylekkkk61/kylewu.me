@@ -13,10 +13,7 @@ export type ProjectLink = {
 }
 
 export type ProjectVisualType =
-  | "kaiyn-workflow"
-  | "pm-lab-research"
-  | "readude-publishing"
-  | "default"
+  "kaiyn-workflow" | "pm-lab-research" | "readude-publishing" | "default"
 
 export type ProjectSection = {
   title: string
